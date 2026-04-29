@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #000000;
+    color: white;
+    padding: 15px 40px;
+
+    display: flex;
+    justify-content: space-between; /*LOGO KIRI MENU KANAN*/
+    align-items: center;  /*posisi vertikal rata tengah*/
+}
+
+header h1 {
+    font-size: 1.3rem; 
+}
+
+nav ul {
+    display: flex;
+    gap: 20px; /*memberi jarak antar menu*/
+    list-style: none; 
+}
+
+nav a {
+    color: white; /*warna link putih*/
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    width: 100%; /*full lebar*/
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: url('/gambar/background.jpg') no-repeat center center/cover; /*rata tengah gambar memenuhi layar*/
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /*hitam transparan*/
+}
+
+.hero * {
+    position: relative;
+    z-index: 1;
+}
+
+.bigtext {
+    font-size: 60px; /*teks besar*/
+    padding: 20px  ;
+}
+
+/* ABOUT */
+.about {
+    padding: 40px; /*memberi jarak agar tidak mepet*/
+}
+
+.title {
+    padding-left: 40px;
+}
+
+.topic-card {
+    background: #adcbf1;
+    padding: 40px; /*ruang antar card*/
+    margin-left: 20px; /*jarak antar card*/
+    margin-right: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /*bayangan lembut*/
+
+    transition: 0.3s; /*animasi halus saat discroll*/
+}
+
+.topic-card h3 { /*JUDUL CARD*/
+    margin-bottom: 10px; /*JARAK ANTAR JUDUL*/
+}
+
+.topic-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.topic-card span { /*TEKS TAMBAHAN*/
+    font-size: 0.9rem;
+    color: #c85d5d;
+}
+
+.topic-card:hover { /*EFEK*/
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+.Juri {
+    padding: 60px 20px; /*ruang atas-bawah*/
+}
+
+.Juri h2 {
+    padding-left: 40px; /*judul geser ke kanan*/
+}
+
+.Juri-list {
+    display: flex;
+    justify-content: center; /*tengah*/
+    gap: 20px; /*jarak antar item*/
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgb(171, 196, 249);
+    border-radius: 10px;
+    width: 220px;
+    padding: 20px; /*atas-bawah*/
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%; /*gambar memenuhi 100persen*/
+    border-radius: 10px; /*sudut gambar membulat/cekung*/
+}
+
+.card h3 {
+    margin-top: 10px;  /*jarak antar gambar dan judul*/
+}
+
+.card p {
+    color: gray; /*warna tulisan bawah namanya*/
+}
+
+.card:hover {
+    transform: translateY(-8px); /*card naik keatas saat disentuh kursor(responsive)*/
+}
+
+/* REGISTER */
+.register {
+    padding: 60px 20px; /*ruang dalam section*/
+    background: #315aaa;
+    background: linear-gradient(rgba)(0,0,0,0.6),rgba(245, 235, 235, 0.6);
+
+}
+
+.register h2 {
+    padding-left: 40px;
+    color: #ffffff;
+}
+
+.form-card {
+    background: #ffffff;
+    max-width: 1500px;
+    margin: 30px auto; /*tengah(auto)*/
+    padding: 25px;
+    border-radius: 12px; /*sudut cekung*/
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); /*efek mengambang*/
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left; /*kekiri*/
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px; /*sudut halus*/
+    border: 1px solid #ccc; /*garis tipis*/
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #000000; /*warna hitam teks putih*/
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer; /*tanda bisa di klik*/
+}
+
+button:hover {
+    background: #000000; /*tidak merubah apa apa*/
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000000;
+    color: white;
+}
+
+/* FLEXBOX LAYOUT */
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    .hero {
+        padding: 30px;
+    }
+}
